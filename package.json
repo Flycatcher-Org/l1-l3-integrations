@@ -1,0 +1,19 @@
+{
+  "name": "l1-l3-integrations",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "level1": "npx ts-node src/level1/solution.ts",
+    "level2": "npx ts-node src/level2/solution.ts",
+    "level3": "npx ts-node src/level3/solution.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2"
+  }
+}
