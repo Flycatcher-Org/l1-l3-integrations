@@ -9,3 +9,4 @@ node_modules/
 dist/
 .playwright/
 .env
+.vscode
