@@ -4,9 +4,9 @@ async function main(): Promise<void> {
   const browser: Browser = await chromium.launch({
     headless: false,
     proxy: {
-      server: "brd.superproxy.io:22225",
-      username: "brd-customer-hl_f0639d14-zone-isp_proxy3-ip-66.227.92.99",
-      password: "",
+      server: "138.226.70.209:7899",
+      username: "gnewamms",
+      password: "dc8ptkapego7",
     },
   });
   const page: Page = await browser.newPage();

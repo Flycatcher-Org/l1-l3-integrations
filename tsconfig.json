@@ -4,8 +4,10 @@
     "module": "commonjs",
     "lib": ["ES2020", "dom"],
     "strict": true,
+    "types": ["node"],
     "esModuleInterop": true,
-    "outDir": "./dist"
+    "outDir": "./dist",
+    "rootDir": "./src"
   },
   "include": ["src/**/*", "tests/**/*"]
 }
